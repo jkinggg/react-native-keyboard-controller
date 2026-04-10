@@ -82,6 +82,7 @@ jobs:
           - Do NOT suggest refactoring or improvements unless it fixes a real bug
           - Do NOT provide general engineering advice
           - Do NOT include reasoning, thinking, or analysis process
+          - Do NOT provide changes overview → only issues spotted during review
           - Do NOT output anything except final result
 
           ---
@@ -105,6 +106,7 @@ jobs:
           - performance suggestions without measurable bug
           - architectural opinions
           - speculative risks
+          - changes overview
 
           Format:
 
